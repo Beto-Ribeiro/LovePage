@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "pageTitle": "Humberto & Giovana ❤️",
+    "favicon": "/favicon.ico"
+  },
+  "gatekeeper": {
+    "enabled": true,
+    "question": "Que dia nós começamos a namorar?",
+    "answer": "10/05/2023"
+  },
+  "hero": {
+    "names": "Humberto & Giovana",
+    "subtitle": "Uma história escrita pelo destino, vivida com amor.",
+    "backgroundImage": "/images/hero.jpg"
+  },
+  "counter": {
+    "startDate": "2023-05-10T00:00:00",
+    "label": "juntos e apaixonados"
+  },
+  "timeline": [
+    {
+      "date": "10 de Maio de 2023",
+      "title": "O começo de tudo ❤️",
+      "description": "Foi nesse dia especial que oficializamos nosso amor e começamos a escrever a nossa história juntos.",
+      "image": "/images/timeline-1.jpg",
+      "imageAlt": "Foto comemorativa do namoro"
+    },
+    {
+      "date": "06 de Junho de 2023",
+      "title": "Nosso primeiro encontro 🛍️",
+      "description": "A gente se encontrou num shopping e foi uma tarde inesquecível. O começo de muitos momentos felizes.",
+      "image": "/images/timeline-2.jpg",
+      "imageAlt": "Foto do primeiro encontro"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/images/gallery-1.jpg",
+      "caption": "Momento especial ❤️"
+    },
+    {
+      "src": "/images/gallery-2.jpg",
+      "caption": "Juntos somos mais"
+    },
+    {
+      "src": "/images/gallery-3.jpg",
+      "caption": "Felicidade é estar com você"
+    },
+    {
+      "src": "/images/gallery-4.jpg",
+      "caption": "Nossa história"
+    },
+    {
+      "src": "/images/gallery-5.jpg",
+      "caption": "Memórias que guardarei para sempre"
+    },
+    {
+      "src": "/images/gallery-6.jpg",
+      "caption": "Te amo, Giovana ❤️"
+    }
+  ],
+  "audio": {
+    "enabled": true,
+    "title": "Nossa Música",
+    "artist": "Baco Exu do Blues",
+    "src": "/audio/nossa-musica.mp3",
+    "cover": "/images/audio-cover.jpg"
+  },
+  "footer": {
+    "message": "Feito com todo o amor do mundo para a pessoa mais especial da minha vida.",
+    "signature": "Humberto ❤️"
+  }
+}
